@@ -1,0 +1,47 @@
+{
+  "author": "Nadia Pell",
+  "title": "Nadia Pell — Undergraduate Researcher in Plant Biology",
+  "pages": 1,
+  "paper": "a4",
+  "headings": [
+    "Nadia Pell",
+    "Education",
+    "Research Experience",
+    "Independent Study",
+    "Poster Presentations",
+    "Teaching",
+    "Awards",
+    "Methods"
+  ],
+  "order": [
+    "Nadia Pell",
+    "Education",
+    "Research Experience",
+    "Independent Study",
+    "Poster Presentations",
+    "Teaching",
+    "Awards",
+    "Methods"
+  ],
+  "contact": [
+    "research-intern@example.org"
+  ],
+  "links": [
+    "mailto:research-intern@example.org",
+    "https://example.org/research-intern"
+  ],
+  "retain": [
+    "Mesa Orchard University",
+    "Greenhouse trials, soil sampling, microscopy, mixed effects models, R and Quarto"
+  ],
+  "groups": {
+    "Mesa Orchard University": [
+      "2023 – 2027",
+      "B.S. in Plant Biology, Statistics Minor"
+    ],
+    "Dryland Crops Laboratory": [
+      "2025 – Present",
+      "Undergraduate Research Assistant"
+    ]
+  }
+}

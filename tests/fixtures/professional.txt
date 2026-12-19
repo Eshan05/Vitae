@@ -1,0 +1,44 @@
+Jonas Mereford
+Staff Software Engineer · Logistics Systems
+Lakehaven, MN · jonas@example.com · (612) 555-0181 · example.com/jonas
+Experience
+Red Spool Freight
+May 2022 – Present
+Staff Software Engineer
+Lakehaven, MN
+• Led six engineers through a depot-by-depot replacement of the dispatch planner. Kept the old planner
+available until both systems agreed on a week of live routes at each depot.
+• Cut the morning route calculation from 19 minutes to 4 by caching road restrictions and recomputing
+only the stops affected by late orders.
+• Paired with dispatchers to design a change log that explains why a shipment moved between trucks.
+Calls to the support desk fell from 46 to 12 per week.
+• Set up failure drills for the on-call rotation. Three teams now rehearse a lost depot connection before
+peak season.
+Copper Finch Markets
+January 2018 – April 2022
+Senior Software Engineer, Inventory
+Lakehaven, MN
+• Rebuilt stock reservations around a PostgreSQL ledger so cashiers and online shoppers could no longer
+claim the last item at the same time.
+• Found a retry loop in handheld scanners by replaying a day of warehouse traffic. Added request keys
+and recovered 120 staff hours a month spent reconciling duplicate receipts.
+• Coached two engineers through their first database migrations, from rehearsal on a restored backup to
+an overnight cutover across 38 stores.
+Blue Quay Parcel
+July 2014 – December 2017
+Software Engineer
+Westmere, WI
+• Built an offline delivery queue for rural drivers. Tested recovery by riding along on routes with long
+gaps in cellular coverage.
+• Added a daily exception report so depot leads could resolve unsigned deliveries before billing.
+Open Source
+Cratepath · Maintainer, Go
+2021 – Present
+Maintain a route replay tool for testing dispatch software. Published synthetic traces for winter road
+closures and shift changes so contributors can reproduce bugs without customer data.
+Education
+B.S. in Computer Science, Westmere Polytechnic
+2014
+Technical Skills
+Languages Go, SQL, Python, Kotlin
+Systems PostgreSQL, Kafka, Redis, Kubernetes, OpenTelemetry

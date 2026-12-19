@@ -1,0 +1,27 @@
+% Rebuild from the root with the commands in docs/layout.md.
+\documentclass{article}
+\usepackage[paperwidth=960bp,paperheight=300bp,margin=0bp]{geometry}
+\usepackage{tikz,fontspec}
+\pagestyle{empty}
+\setmainfont{texgyrepagella-regular.otf}
+\setsansfont{texgyreheros-regular.otf}
+\definecolor{wine}{HTML}{56292C}
+\definecolor{peach}{HTML}{F4C6A4}
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+\fill[wine] (0,0) rectangle (960,300);
+\foreach \r in {235,249,...,445} {\draw[peach,opacity=.12,line width=.6bp] (706,50) circle[radius=\r bp];}
+\node[anchor=west,text=white,inner sep=0] at (43,198) {\fontsize{88bp}{96bp}\selectfont Vitae};
+\node[anchor=west,text=peach,inner sep=0] at (47,120) {\sffamily\fontsize{21bp}{25bp}\selectfont One résumé. Every role.};
+\draw[peach,line width=1bp] (48,78)--(78,78);
+\node[anchor=west,text=white,inner sep=0] at (90,78) {\sffamily\fontsize{13bp}{16bp}\selectfont Résumés and CVs in LaTeX};
+\foreach \x/\y/\a/\file in {375/226/6/professional-classic,667/278/-6/academic-editorial,475/195/0/undergraduate-classic}{
+\begin{scope}[shift={(\x,\y)},rotate=\a,transform shape]
+\foreach \d in {2,4,...,16}{\fill[black,opacity=.018] (-\d,-500) rectangle (365+\d,\d);}
+\node[anchor=north west,inner sep=0] at (0,0) {\includegraphics[width=365bp]{tests/visual/\file-1.png}};
+\end{scope}}
+\end{scope}
+\end{tikzpicture}
+\end{document}

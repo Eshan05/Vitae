@@ -1,0 +1,61 @@
+\DocumentMetadata{lang=en-US,tagging=on}
+\documentclass[style=editorial,paper=a4,size=11]{vitae}
+% Optional entries are independent of the layout. Change true to false
+% or false to true below to choose how much sample content to include.
+\newif\ifextendedsample
+\extendedsamplefalse
+\profile{Nadia Pell}{Undergraduate Researcher in Plant Biology}{Davis, CA \sep \email{research-intern@example.org} \sep \href{https://example.org/research-intern}{example.org/research-intern}}
+\begin{document}
+\maketitle
+
+\cvsection{Education}
+\entry{Mesa Orchard University}{2023 – 2027}{B.S. in Plant Biology, Statistics Minor}{Davis, CA}
+\summary{Selected courses include experimental design, plant physiology, soil chemistry and spatial statistics.}
+
+\cvsection{Research Experience}
+\entry{Dryland Crops Laboratory}{2025 – Present}{Undergraduate Research Assistant}{Davis, CA}
+\begin{highlights}
+  \item Designed a randomized greenhouse trial with 144 seedlings to test how watering intervals affect root growth.
+  \item Measured leaf temperature twice daily and recorded soil moisture at three depths in each plot.
+  \item Identified a calibration error in two probes by comparing sensor readings with soil samples dried overnight.
+\end{highlights}
+
+\cvsection{Independent Study}
+\project{Measuring roots through glass}{R, ImageJ}{2026}
+\begin{highlights}
+  \item Traced 320 root images and compared automated length estimates with measurements from two independent readers.
+  \item Published an annotated image set and a protocol for handling roots that cross the edge of the frame.
+\end{highlights}
+
+\ifextendedsample
+\project{Seed bank viability}{R, microscopy}{2025}
+\begin{highlights}
+  \item Compared germination across six storage temperatures using 480 seeds from a single harvest to isolate the effect of temperature.
+  \item Scored seed damage under a microscope and found that cracked coats accounted for most failed germination in the coldest treatment.
+\end{highlights}
+\fi
+
+\cvsection{Poster Presentations}
+\dated{\textbf{Root growth under intermittent irrigation}}{Apr 2026}
+\summary{Western Student Plant Science Forum, Fresno, CA. Presented with Dr. Rue Tilden.}
+
+\dated{\textbf{Can leaf color predict water stress?}}{Oct 2025}
+\summary{Mesa Orchard Undergraduate Symposium. Compared phone photographs with chlorophyll meter readings from 80 tomato plants under two irrigation schedules.}
+
+\cvsection{Teaching}
+\dated{\textbf{Peer tutor, Introductory Statistics}}{2025 – 2026}
+\summary{Led weekly workshops on confidence intervals and sample size for 24 biology students.}
+
+\ifextendedsample
+\dated{\textbf{Greenhouse orientation leader}}{2025 – Present}
+\summary{Train incoming students to identify pest damage, isolate affected trays and record treatments in a shared greenhouse log.}
+\fi
+
+\cvsection{Awards}
+\dated{\textbf{Summer Field Research Fellowship, \$3,200}}{2026}
+\dated{\textbf{Departmental Award for Experimental Design}}{2025}
+
+\cvsection{Methods}
+\summary{Greenhouse trials, soil sampling, microscopy, mixed effects models, R and Quarto}
+
+\end{document}

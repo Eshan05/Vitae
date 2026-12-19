@@ -1,0 +1,48 @@
+{
+  "author": "Sofia Bellan",
+  "title": "Sofia Bellan — Postdoctoral Researcher in Linguistics",
+  "pages": 1,
+  "editorial_pages": 2,
+  "paper": "a4",
+  "headings": [
+    "Sofia Bellan",
+    "Appointments",
+    "Education",
+    "Journal Articles",
+    "Conference Papers",
+    "Preprints",
+    "Invited Talks",
+    "Teaching and Service"
+  ],
+  "order": [
+    "Sofia Bellan",
+    "Appointments",
+    "Education",
+    "Journal Articles",
+    "Conference Papers",
+    "Preprints",
+    "Invited Talks",
+    "Teaching and Service"
+  ],
+  "contact": [
+    "early-career@example.org"
+  ],
+  "links": [
+    "mailto:early-career@example.org",
+    "https://example.org/early-career"
+  ],
+  "retain": [
+    "Lakefront Language Center",
+    "Reviewer, Family Language Studies and Lakes Language Forum"
+  ],
+  "groups": {
+    "Lakefront Language Center": [
+      "2025 – Present",
+      "Postdoctoral Fellow"
+    ],
+    "Harbor Elm University": [
+      "2020 – 2025",
+      "Ph.D. in Linguistics"
+    ]
+  }
+}

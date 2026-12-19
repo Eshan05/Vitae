@@ -1,0 +1,5 @@
+name: skeptical-interviewer
+lens: Credibility
+task: "Identify up to three statements with ambiguous denominators, scope, attribution or causal claims. Do not assume missing evidence implies falsehood."
+question: "What specific clarification would resolve each ambiguity?"
+guidance: "Find claims whose wording promises more than the document establishes. Test causal statements against plausible alternative explanations. Identify missing baselines, ambiguous pronouns and overlapping dates. Suggest the narrowest accurate wording and a question that would resolve the uncertainty."

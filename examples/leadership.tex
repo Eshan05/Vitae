@@ -1,0 +1,57 @@
+\DocumentMetadata{lang=en-US,tagging=on}
+\documentclass[style=editorial,paper=a4,size=11]{vitae}
+% Optional entries are independent of the layout. Change true to false
+% or false to true below to choose how much sample content to include.
+\newif\ifextendedsample
+\extendedsamplefalse
+\profile{Lena Ordel}{Principal Engineer, Energy Systems}{Boulder, CO \sep \email{leadership@example.org} \sep \href{https://example.org/leadership}{example.org/leadership}}
+\begin{document}
+\maketitle
+
+\cvsection{Professional Summary}
+\summary{Principal engineer with 11 years in grid automation, from embedded sensors to battery controls. Leads six teams building systems that keep substations operating through network outages.}
+
+\cvsection{Experience}
+\entry{North Basin Grid}{2021 – Present}{Principal Engineer}{Boulder, CO}
+\begin{highlights}
+  \item Set the technical direction for six teams coordinating battery storage across 42 municipal substations.
+  \item Designed a local fallback controller that kept batteries within safe operating limits during a 48-hour network outage test.
+  \item Negotiated a common telemetry format with four equipment vendors, cutting integration time from 12 weeks to five.
+\end{highlights}
+\entry{Grey Peak Instruments}{2015 – 2021}{Senior Embedded Engineer}{Fort Collins, CO}
+\begin{highlights}
+  \item Led eight engineers through two generations of field hardware deployed at 650 remote monitoring sites.
+  \item Reduced power consumption by a third by scheduling radio transmissions around sensor sampling intervals.
+\end{highlights}
+
+\cvsection{Patents}
+% Fictional identifiers. Replace with the issued patent number and grant date.
+\dated{\textbf{Adaptive sampling for battery monitoring}}{Granted Sep 2025}
+\summary{L. Ordel and J. Marr. U.S. Patent No. XX,XXX,101.}
+\dated{\textbf{Coordinated restart of remote meters}}{Granted Mar 2022}
+\summary{L. Ordel. U.S. Patent No. XX,XXX,102.}
+
+\cvsection{Technical Leadership}
+\dated{\textbf{Chair, Mountain Utilities Interoperability Group}}{2023 – Present}
+\summary{Organize annual compatibility trials where 11 utilities test new equipment against shared failure scenarios.}
+\dated{\textbf{Invited keynote, Regional Grid Engineering Summit}}{2025}
+\summary{Keeping remote substations operational during extended network outages.}
+
+\ifextendedsample
+\dated{\textbf{Engineering Fellow, Grid Reliability Lab}}{2022 – 2024}
+\summary{Coached three utility teams through staged network failures. Their recovery drills exposed a clock synchronization bug that delayed battery dispatch after a restart.}
+
+\dated{\textbf{Safety review board}, Technical chair}{2022 – Present}
+\summary{Introduced a release checklist after a firmware change reset charge limits across a test fleet. Required every controller to survive a simulated power loss at each stage of installation.}
+\dated{\textbf{Embedded systems apprenticeship}, Program founder}{2018 – 2021}
+\summary{Paired junior engineers with field technicians to investigate failures on returned devices. Four teams shipped fixes for water damage, intermittent power and clock drift.}
+\fi
+
+\cvsection{Technical Skills}
+\summary{Embedded C, Rust, CAN bus, Modbus, power electronics and hardware-in-the-loop testing.}
+
+\cvsection{Education}
+\dated{\textbf{M.S. in Electrical Engineering, Juniper Ridge University}}{2015}
+\dated{\textbf{B.S. in Computer Engineering, East Bluff College}}{2013}
+
+\end{document}

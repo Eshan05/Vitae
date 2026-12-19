@@ -1,0 +1,21 @@
+\geometry{left=20mm,right=20mm,top=17mm,bottom=21mm,footskip=11mm}
+\def\vtDefaultFonts{pagella}
+\def\vtDefaultAccent{7B3028}
+\definecolor{ink}{HTML}{242525}
+\AtBeginDocument{\color{ink}}
+\def\vtNameFont{\fontsize{37}{40}\selectfont}
+\def\vtHeading{\sffamily\bfseries\fontsize{10}{12}\selectfont\color{accent}\addfontfeatures{LetterSpace=7}}
+\def\vtDate#1{\sffamily\small\color{secondary}#1}
+\def\vtHeader#1#2#3{%
+  {\color{accent}\hrule height 2.5pt}\vspace{14pt}
+  \vtName{#1}%
+  {\large\itshape\color{accent}#2\par}\vskip4pt{\small\sffamily #3\par}}
+\linespread{1.07}
+\def\vtGap{10pt}
+\def\vtAfterHeading{\nobreak\vskip1pt{\color{accent!50}\hrule height .35pt}\nobreak\vskip7pt}
+\def\vtCompactEditorial{%
+  \def\vtNameFont{\fontsize{30}{32}\selectfont}%
+  \def\vtAfterHeading{}}
+\def\ps@plain{%
+  \def\@oddfoot{\sffamily\footnotesize\color{secondary}\vbox{\hsize=\textwidth\hrule height .35pt\vskip5pt\hbox to \textwidth{\vtAuthor\hfil Curriculum vitae\enspace\textbar\enspace \thepage}}}%
+  \let\@evenfoot\@oddfoot}

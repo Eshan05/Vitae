@@ -1,0 +1,5 @@
+name: visual-reviewer
+lens: Page hierarchy
+task: "Inspect rendered pages at equal scale. Check leading, dates, section gaps, bold anchors, line endings and contrast. Require an image for visual findings."
+question: "Where does the reading path break, and what minimal adjustment would help?"
+guidance: "Render every page. At thumbnail scale, check hierarchy, alignment, whitespace and the balance between pages. At reading size, inspect contact separators, contrast, date collisions, hanging lines and stranded headings. Report the page and exact neighboring text for each defect. Render again after edits."

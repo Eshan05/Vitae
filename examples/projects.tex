@@ -1,0 +1,73 @@
+\DocumentMetadata{lang=en-US,tagging=on}
+\documentclass[style=classic,paper=a4,size=11]{vitae}
+% Optional entries are independent of the layout. Change true to false
+% or false to true below to choose how much sample content to include.
+\newif\ifextendedsample
+\extendedsampletrue
+\profile{Theo Fenwick}{Computer Science Student}{Madison, WI \sep \email{projects@example.org} \sep \href{https://example.org/projects}{example.org/projects}}
+\begin{document}
+\maketitle
+
+\cvsection{Education}
+\entry{Lake Alder College}{2024 – 2028}{B.S. in Computer Science, Minor in Music}{Madison, WI}
+\summary{Coursework in data structures, computer networks, databases and digital signal processing.}
+
+\cvsection{Selected Projects}
+\project{Practice Room Exchange}{TypeScript, SQLite}{2026}
+\begin{highlights}
+  \item Designed a booking calendar for 18 rehearsal rooms after two ensembles arrived for the same recital slot.
+  \item Enforced booking limits in a single database transaction and tested simultaneous requests for the last available room.
+  \item Added a waitlist that offers cancelled slots to the next ensemble and expires unanswered offers after 15 minutes.
+\end{highlights}
+\project{Pocket Tuner}{Rust, Web Audio}{2025 – 2026}
+\begin{highlights}
+  \item Built a browser tuner that works offline in basement practice rooms with unreliable reception.
+  \item Tested pitch estimates against 240 recorded notes and reduced octave errors from 31 to 6 by checking harmonics.
+  \item Published the recordings and a test runner so classmates could compare pitch detection methods.
+\end{highlights}
+
+\ifextendedsample
+\project{Score Search}{Python, SQLite}{2025}
+\begin{highlights}
+  \item Indexed 1,800 scores from the college music library by instrument, difficulty and ensemble size so students could find pieces for an incomplete orchestra.
+  \item Matched alternate spellings of composer names against the library catalog and flagged 63 duplicate records for review.
+\end{highlights}
+
+\project{Loop Station}{C++, JUCE}{2025}
+\begin{highlights}
+  \item Built a four-track looper for a foot pedal controller, synchronizing incoming guitar recordings to the first track without stopping playback.
+  \item Moved file writes off the audio thread after tracing clicks to disk activity during overdubs.
+\end{highlights}
+\fi
+
+% Keep the extended Editorial sample on two balanced pages. Revisit after editing.
+\ifextendedsample\ifx\vtStyle\vtClassicStyle\else\newpage\fi\fi
+\cvsection{Open Source}
+\project{Transit Patch}{Python, GTFS}{2025}
+\begin{highlights}
+  \item Contributed a timetable validator to an open-source transit toolkit used by three campus shuttle teams.
+  \item Added tests for overnight routes after finding that departures past midnight disappeared from Sunday schedules.
+\end{highlights}
+
+\ifextendedsample
+\project{Accessible Sheets}{JavaScript, SVG}{2024}
+\summary{Added keyboard navigation to a sheet music viewer and worked with two visually impaired musicians to test how screen readers announce repeats and key changes.}
+\fi
+
+\cvsection{Extracurricular Activities}
+\entry{Chamber Music Society}{2025 – Present}{Rehearsal Coordinator}{Lake Alder College}
+\begin{highlights}
+  \item Organize weekly rehearsals for 12 ensembles and teach new members how to reserve rooms.
+\end{highlights}
+
+\dated{\textbf{Volunteer Music Tutor}, Lake Alder Public Library}{2024 – Present}
+\summary{Teach six beginners to read music in a free Saturday violin class.}
+
+\cvsection{Awards}
+\dated{\textbf{First place, Lake Alder Civic Tech Hackathon}}{2026}
+\dated{\textbf{College of Science Project Grant, \$750 for audio equipment}}{2025}
+
+\cvsection{Skills}
+\summary{Python, Rust, TypeScript, SQL, Git, Linux, PostGIS and Web Audio}
+
+\end{document}

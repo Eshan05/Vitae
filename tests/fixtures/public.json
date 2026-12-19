@@ -1,0 +1,15 @@
+{
+  "LICENSE": "b787ec63538ae48f2169397d5d11d16d0b875af51bebbd0054379f97af9e2d51",
+  "vitae.cls": "a02ef8cbc4e13f73c704b416965abb5b61e71f282482029ed60e2310b45ca85c",
+  "styles/classic.tex": "568e70d5f44f802cb510370541dde717b28d67c1a830545c89d192d62d5f4971",
+  "styles/editorial.tex": "61373413d45c6f8d00c0f0b08eddd311d1ed041cb0810ad1dd33a8ecf9fd5093",
+  "examples/undergraduate.tex": "ecaaa02f3f35771f0eeb2926d064d740e18cbecd798c18c270012ba492bd7628",
+  "examples/professional.tex": "3a5be09b9e64e42a8a6a91a2a268ccb2d1e725619860fe759220c00458c25b19",
+  "examples/academic.tex": "dba10dbe611db3595a8f6767ab5861e0f7f9b9746a521b56933a31597aeefd01",
+  "examples/projects.tex": "d9b3f5c0dc172f8f629247e5360f169d136422043c6eb3c2995923ba1b2b1475",
+  "examples/research-intern.tex": "63ed42126c5d96d272bf3e6ae4a3ddb5d57ad411d553de007eddef0d328eea3f",
+  "examples/progression.tex": "fa2dfc49289111ab915dcaf684ac4bb18942d399740e23cb90b0cfbf4519beb5",
+  "examples/leadership.tex": "a24cd1af88133ecd9c8dc4c7d7abbe27c0bccf4f37e7096778f57271474646ac",
+  "examples/masters.tex": "8defa39ca9c7b010cd86b52346022da41a07bd16ce82a12780d3aaa721e3c6cc",
+  "examples/early-career.tex": "3f573c7f08a44da629e1477da4710e792d1dc98bb38116316d61257ebbc386e5"
+}

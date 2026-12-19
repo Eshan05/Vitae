@@ -1,0 +1,5 @@
+name: senior-engineer
+lens: Engineering depth
+task: "Trace mechanism to outcome. Distinguish scale from throughput and implementation from a named technology."
+question: "Which claim would survive a design review and which needs a technical correction?"
+guidance: "For each substantial technical claim, identify the constraint, design choice, trade-off and observed result. Check units, workload, measurement windows and failure cases. Replace tool inventories with concrete engineering decisions where the supplied facts support them."

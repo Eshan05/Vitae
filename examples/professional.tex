@@ -1,0 +1,60 @@
+% Compile with LuaLaTeX.
+\DocumentMetadata{lang=en-US,tagging=on}
+\documentclass[style=classic,paper=letter,size=11]{vitae}
+% Optional entries are independent of the layout. Change true to false
+% or false to true below to choose how much sample content to include.
+\newif\ifextendedsample
+\extendedsampletrue
+\profile{Jonas Mereford}
+  {Staff Software Engineer · Logistics Systems}
+  {Lakehaven, MN \sep \email{jonas@example.com} \sep (612) 555-0181 \sep
+   \href{https://example.com/jonas}{example.com/jonas}}
+
+\begin{document}
+\maketitle
+\cvsection{Experience}
+\entry{Red Spool Freight}{May 2022 – Present}
+  {Staff Software Engineer}{Lakehaven, MN}
+\begin{highlights}
+  \item Led six engineers through a depot-by-depot replacement of the dispatch planner. Kept the old planner available until both systems agreed on a week of live routes at each depot.
+  \item Cut the morning route calculation from 19 minutes to 4 by caching road restrictions and recomputing only the stops affected by late orders.
+  \item Paired with dispatchers to design a change log that explains why a shipment moved between trucks. Calls to the support desk fell from 46 to 12 per week.
+  \item Set up failure drills for the on-call rotation. Three teams now rehearse a lost depot connection before peak season.
+\end{highlights}
+
+\entry{Copper Finch Markets}{January 2018 – April 2022}
+  {Senior Software Engineer, Inventory}{Lakehaven, MN}
+\begin{highlights}
+  \item Rebuilt stock reservations around a PostgreSQL ledger so cashiers and online shoppers could no longer claim the last item at the same time.
+  \item Found a retry loop in handheld scanners by replaying a day of warehouse traffic. Added request keys and recovered 120 staff hours a month spent reconciling duplicate receipts.
+  \item Coached two engineers through their first database migrations, from rehearsal on a restored backup to an overnight cutover across 38 stores.
+\end{highlights}
+
+\entry{Blue Quay Parcel}{July 2014 – December 2017}
+  {Software Engineer}{Westmere, WI}
+\begin{highlights}
+  \item Built an offline delivery queue for rural drivers. Tested recovery by riding along on routes with long gaps in cellular coverage.
+  \item Added a daily exception report so depot leads could resolve unsigned deliveries before billing.
+\end{highlights}
+
+% Keep the extended Editorial sample on two balanced pages. Revisit after editing.
+\ifextendedsample\ifx\vtStyle\vtClassicStyle\else\newpage\fi\fi
+\cvsection{Open Source}
+\project{\href{https://example.com/cratepath}{Cratepath}}{Maintainer, Go}{2021 – Present}
+\summary{Maintain a route replay tool for testing dispatch software. Published synthetic traces for winter road closures and shift changes so contributors can reproduce bugs without customer data.}
+
+\ifextendedsample
+\project{Dock Clock}{Contributor, Rust}{2020 – 2022}
+\summary{Contributed a parser for handheld scanner logs that reconstructs the order of deliveries when drivers cross time zones or reconnect after a shift.}
+
+\project{Route Bench}{Maintainer, Python}{2018 – 2021}
+\summary{Created a benchmark for comparing delivery schedules under bridge closures and changing driver shifts. Published 36 scenarios with known solutions so maintainers could measure the cost of faster routing algorithms.}
+\fi
+
+\cvsection{Education}
+\credential{B.S. in Computer Science}{Westmere Polytechnic}{2014}
+
+\cvsection{Technical Skills}
+\skill{Languages}{Go, SQL, Python, Kotlin}
+\skill{Systems}{PostgreSQL, Kafka, Redis, Kubernetes, OpenTelemetry}
+\end{document}

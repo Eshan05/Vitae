@@ -1,0 +1,12 @@
+{
+  "transcript": "academic.txt",
+  "author": "Inés Valdora",
+  "title": "Inés Valdora — Assistant Professor of Marine Ecology",
+  "paper": "a4", "pages": 2,
+  "headings": ["Inés Valdora", "Research", "Appointments", "Education", "Selected Publications", "Grants", "Teaching", "Graduate Supervision", "Invited Talks", "Data and Software", "Service and Outreach", "Honors"],
+  "contact": ["ines@example.edu", "example.org/tidepool"],
+  "links": ["mailto:ines@example.edu", "https://example.org/tidepool", "https://doi.org/10.0000/jse.2026.42"],
+  "order": ["Inés Valdora", "Research", "Appointments", "Education", "Selected Publications", "Grants", "Teaching", "Graduate Supervision", "Invited Talks", "Data and Software", "Service and Outreach", "Honors"],
+  "groups": {"Kelp Reach Marine Station": ["Postdoctoral Fellow", "2019 – 2022"], "Coastline Science Trust": ["Principal investigator", "2025 – 2028"]},
+  "retain": ["10.0000/jse.2026.42", "Valdora, I.", "year’s observations"]
+}

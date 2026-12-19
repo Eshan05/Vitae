@@ -1,0 +1,5 @@
+name: editorial-reviewer
+lens: Editorial quality
+task: "Read aloud. Locate unclear subjects, repetitive framing, weak verbs and details lost in consolidation. Preserve technical meaning."
+question: "Which single rewrite most improves flow without sacrificing impact?"
+guidance: "Mark repeated claims, unclear subjects and jargon. Check parallel structure, verb tense, punctuation and date conventions. For publications check author emphasis, venue, year and identifier against supplied records. Offer one concise rewrite that preserves the meaning of the original."

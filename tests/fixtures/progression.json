@@ -1,0 +1,40 @@
+{
+  "author": "Caleb Rowen",
+  "title": "Caleb Rowen — Payments Engineer",
+  "pages": 1,
+  "editorial_pages": 2,
+  "paper": "a4",
+  "headings": [
+    "Caleb Rowen",
+    "Experience",
+    "Open Source",
+    "Engineering Talks",
+    "Education",
+    "Technical Skills"
+  ],
+  "order": [
+    "Caleb Rowen",
+    "Experience",
+    "Open Source",
+    "Engineering Talks",
+    "Education",
+    "Technical Skills"
+  ],
+  "contact": [
+    "progression@example.org"
+  ],
+  "links": [
+    "mailto:progression@example.org",
+    "https://example.org/progression"
+  ],
+  "retain": [
+    "Copper Vale Payments",
+    "Go, PostgreSQL, Kafka, Redis, Terraform, Kubernetes and OpenTelemetry"
+  ],
+  "groups": {
+    "Copper Vale Payments": [
+      "2017 – Present",
+      "Staff Software Engineer"
+    ]
+  }
+}

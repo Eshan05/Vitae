@@ -1,0 +1,63 @@
+\DocumentMetadata{lang=en-US,tagging=on}
+\documentclass[style=classic,paper=a4,size=11]{vitae}
+% Optional entries are independent of the layout. Change true to false
+% or false to true below to choose how much sample content to include.
+\newif\ifextendedsample
+\extendedsampletrue
+\profile{Caleb Rowen}{Payments Engineer}{Denver, CO \sep \email{progression@example.org} \sep \href{https://example.org/progression}{example.org/progression}}
+\begin{document}
+\maketitle
+
+\cvsection{Experience}
+\entry{Copper Vale Payments}{2017 – Present}{Staff Software Engineer}{2023 – Present}
+\begin{highlights}
+  \item Led the migration of 38 merchants to a shared settlement ledger while both systems processed live transactions.
+  \item Reconciled daily totals against bank statements and blocked payouts whenever the two balances diverged.
+  \item Cut settlement time from 95 to 22 minutes by partitioning ledger writes by merchant and currency.
+  \item Introduced replayable payment events so support engineers could reconstruct disputed refunds without querying production.
+  \item Worked with finance to replace monthly spreadsheet reviews with a daily report of unmatched transfers.
+  \item Mentored four engineers through their first on-call rotations and ran quarterly bank outage exercises.
+\end{highlights}
+\dated{\textbf{Senior Software Engineer}}{2020 – 2023}
+\begin{highlights}
+  \item Designed idempotency keys for merchant retries and reduced duplicate charges from 34 per month to fewer than two.
+  \item Added contract tests for six bank integrations and caught three incompatible changes before deployment.
+  \item Built a merchant sandbox that reproduces delayed callbacks, reversals and partial refunds.
+\end{highlights}
+\dated{\textbf{Software Engineer}}{2017 – 2020}
+\begin{highlights}
+  \item Implemented the first recurring billing API and wrote integration guides for the initial 12 customers.
+  \item Reduced support requests by exposing the next billing date and the reason for each failed payment.
+\end{highlights}
+
+% Keep the extended Editorial sample on two balanced pages. Revisit after editing.
+\ifextendedsample\ifx\vtStyle\vtClassicStyle\else\newpage\fi\fi
+\cvsection{Open Source}
+\project{Ledger Fixtures}{Maintainer}{2021 – Present}
+\begin{highlights}
+  \item Published synthetic bank statements covering 46 reconciliation cases and reviewed adapters for three regional formats.
+\end{highlights}
+
+\project{Bank Calendar}{Go, PostgreSQL}{2019 – 2024}
+\begin{highlights}
+  \item Published a settlement calendar that accounts for bank holidays, early closures and currency cutoffs across nine markets.
+  \item Converted five years of missed payment deadlines into regression tests and caught a daylight saving error affecting Monday payouts.
+\end{highlights}
+
+\cvsection{Engineering Talks}
+\summary{Presented a live reconstruction of a failed settlement at the Front Range Payments Forum. Attendees used simulated bank statements to identify the first missing transfer.}
+
+\ifextendedsample
+\dated{\textbf{When a refund arrives before the charge}, Denver Go Group}{2024}
+\summary{Demonstrated how to handle out-of-order bank callbacks by replaying the same transaction history against three ledger designs. Published a hands-on exercise for 45 attendees.}
+\dated{\textbf{Designing a bank sandbox}, Merchant Developer Day}{2022}
+\summary{Led a workshop where integration engineers tested failed transfers, duplicate requests and delayed settlements against a local bank simulator.}
+\fi
+
+\cvsection{Education}
+\dated{\textbf{B.S. in Information Systems, Silver Mesa College}}{2017}
+
+\cvsection{Technical Skills}
+\summary{Go, PostgreSQL, Kafka, Redis, Terraform, Kubernetes and OpenTelemetry}
+
+\end{document}

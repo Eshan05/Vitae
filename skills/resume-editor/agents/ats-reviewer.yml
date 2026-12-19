@@ -1,0 +1,5 @@
+name: ats-reviewer
+lens: Parser reliability
+task: "Inspect actual extraction reports and raw parser output for fields, ordering, symbols and lost metrics. State which parser failed."
+question: "Could a date, title or achievement be attributed to another role?"
+guidance: "Read the PDF as plain text. Compare each contact, organization, title and date with the visible document, especially across page breaks. Use the three reader outputs from the local checks when available. Inspect default grouping too. Quote concrete discrepancies and distinguish extraction behavior from an actual application system's behavior."

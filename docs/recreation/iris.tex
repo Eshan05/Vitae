@@ -1,0 +1,57 @@
+% Compile twice with LuaLaTeX from the Vitae root.
+\DocumentMetadata{lang=en-US,tagging=on}
+\documentclass[paper=letter,style=classic,accent=056363]{vitae}
+\geometry{left=50bp,right=50bp,top=30bp,bottom=34bp}
+\setmainfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold]
+\newfontfamily\displayface{texgyretermes-bold.otf}
+\definecolor{ink}{HTML}{1A2936}
+\makeatletter
+\def\vtNameFont{\displayface\fontsize{38bp}{40bp}\selectfont}
+\def\vtHeader#1#2#3{%
+  {\color{accent}\hrule height 4bp}\vskip 16.9bp
+  \vtName{#1}%
+  {\color{accent}\bfseries\fontsize{14bp}{22bp}\selectfont #2\par}
+  \vskip 7bp #3\par}
+\def\vtHeading{\color{accent}\bfseries\fontsize{12bp}{15bp}\selectfont}
+\def\vtAfterHeading{{\color{accent}\hrule height .7bp}\nobreak\vskip 13.3bp}
+\def\vtSectionGap{14.75bp}
+\def\vtGap{16.25bp}
+\def\vtDate#1{\normalfont\fontsize{10bp}{15bp}\selectfont #1}
+\makeatother
+\hypersetup{urlcolor=ink}
+\newcommand{\position}[2]{%
+  {\fontsize{12bp}{15bp}\selectfont\dated{\textbf{#1}}{#2}}\nobreak\vskip 4bp}
+\profile{Iris Fenley}{Exhibition Designer}
+  {Seattle, WA\hspace{9.17bp} /\hspace{9.17bp} \href{mailto:iris@example.org}{iris@example.org}\hspace{9.17bp} /\hspace{9.17bp} \href{https://example.org/iris}{example.org/iris}}
+\begin{document}
+\color{ink}\fontsize{11bp}{15bp}\selectfont
+\maketitle
+{\def\vtSectionGap{5.75bp}\cvsection{EXPERIENCE}}
+\position{Senior Exhibition Designer, Soundline Museum}{2022 to present}
+Led the redesign of four permanent galleries with a team of six fabricators and educators.\\
+Tested tactile maps with 28 visitors and moved the orientation station to the entrance.\\
+Reduced installation time from ten days to six by standardizing wall panel connections.
+
+\addvspace{22bp}\position{Exhibition Designer, Alder Pier Studio}{2018 to 2022}
+Designed a traveling exhibition on coastal migration for nine public libraries.\\
+Built a modular display that fits through a standard doorway and packs into two crates.\\
+Trained library staff to install each exhibit without a specialist crew.
+
+\addvspace{22bp}\position{Design Assistant, Foldworks}{2016 to 2018}
+Produced scale models and fabrication drawings for 14 community history exhibits.\\
+Created a materials library with cost, lead time and reuse notes for each sample.
+
+\par\addvspace{31bp}\cvsection{SELECTED WORK}
+\position{The Sound Beneath the Pier}{2025}
+Paired underwater recordings with a tactile shoreline model for a marine science gallery.\\
+Worked with local fishers to identify the sounds of seasonal boat traffic.
+
+\addvspace{22bp}\position{Letters from Home}{2023}
+Designed adjustable reading tables for a collection of 120 handwritten letters.\\
+Tested lighting angles with conservators to limit glare and protect fragile paper.
+
+\cvsection{EDUCATION}
+\position{BFA in Industrial Design, West Harbor College}{2016}
+{\def\vtSectionGap{17.75bp}\def\vtAfterHeading{{\color{accent}\hrule height .7bp}\nobreak\vskip 17bp}\cvsection{TOOLS AND METHODS}}
+Rhino, AutoCAD, Illustrator, scale modeling, accessible wayfinding and visitor interviews
+\end{document}

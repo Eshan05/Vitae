@@ -1,0 +1,89 @@
+Inés Valdora
+Assistant Professor of Marine Ecology
+Cape Sorrel University · ines@example.edu · example.org/tidepool
+Research
+I study how small changes in the shape of a rocky shore affect the survival of intertidal animals during
+heat waves. My group pairs temperature records from individual crevices with long-term surveys of
+snail and barnacle populations.
+Appointments
+Cape Sorrel University
+2022 – Present
+Assistant Professor, Department of Biology
+Cape Sorrel, ME
+Kelp Reach Marine Station
+2019 – 2022
+Postdoctoral Fellow in Coastal Ecology
+Shoal Bay, WA
+Education
+Ph.D. in Ecology, University of North Shoals
+2019
+Dissertation, Thermal refuges on wave-cut platforms. Advisor, Prof. Elio Fenmar.
+B.Sc. in Zoology, South Barrow College
+2013
+Selected Publications
+Valdora, I., N. Orris and P. Silven. When does a crevice become a refuge? Heat exposure at the scale
+of a limpet. Journal of Shore Ecology 18 (2026), 42–61. doi 10.0000/jse.2026.42
+Orris, N. and I. Valdora. Nighttime cooling predicts barnacle recruitment on exposed headlands.
+Coastal Field Studies 9 (2025), 112–128
+Valdora, I. and E. Fenmar. A decade of shell growth across a gradient of tidal splash. Marine
+Population Letters 31 (2023), 201–217
+Silven, P., I. Valdora and L. Venn. Estimating low-tide exposure from photographs of wet rock.
+Methods in Littoral Biology 7 (2021), 8–19
+Valdora, I. and E. Fenmar. Shelter use by juvenile snails across the spring tide cycle. Intertidal
+Ecology 12 (2019), 74–89
+Grants
+Coastline Science Trust, Principal investigator
+2025 – 2028
+Mapping cool corridors on warming shores. $184,000 for three field seasons.
+Sorrel Faculty Fund, Principal investigator
+2023 – 2024
+Low-cost temperature loggers for undergraduate field courses. $12,500.
+Kelp Reach Research Award, Co-investigator
+2020 – 2021
+An open reference collection of shell temperature records. $8,200.
+1
+
+Teaching
+Field Ecology, Cape Sorrel University
+Autumn 2022 – 2026
+Designed a field course in which students return to the same transect each month. Each cohort audits
+the previous year’s observations before adding records to the archive.
+Models for Marine Biologists, Cape Sorrel University
+Spring 2024 – 2026
+Graduate seminar on fitting population models to incomplete surveys. Students replicate a published
+analysis and defend one change to the sampling design.
+Invertebrate Zoology, University of North Shoals
+2015 – 2018
+Led microscopy practicals and supervised weekend trips to the teaching shore.
+Graduate Supervision
+Nila Orris, Ph.D. candidate, primary advisor
+2023 – Present
+Settlement windows for barnacles during summer heat waves.
+Ari Mossel, M.Sc., primary advisor
+2022 – 2025
+Calibrating infrared images of mussel beds against shell temperatures.
+Invited Talks
+What a tide table misses, South Barrow College
+October 2026
+The climate under a shell, Shoal Bay Aquarium
+March 2025
+Reading heat from rock, North Shoals Ecology Seminar
+May 2024
+Data and Software
+Ledge · R package and field handbook
+2022 – Present
+Released calibration routines, annotated photographs and a teaching dataset for matching
+temperature loggers to quadrat surveys.
+Service and Outreach
+Collections Committee, Cape Sorrel University
+2024 – Present
+Coordinate the digitization of student field notebooks from the 1970s.
+Volunteer Naturalist, Sorrel Point Reserve
+2022 – Present
+Lead public low-tide walks in English and Spanish each summer.
+Honors
+Early Career Fieldwork Prize, Littoral Research Society
+2025
+Graduate Teaching Fellowship, University of North Shoals
+2017
+2

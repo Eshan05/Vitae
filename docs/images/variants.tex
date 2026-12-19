@@ -1,0 +1,24 @@
+\documentclass{article}
+\usepackage[paperwidth=960bp,paperheight=422bp,margin=0bp]{geometry}
+\usepackage{tikz,fontspec}
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold]
+\pagestyle{empty}
+\definecolor{wine}{HTML}{56292C}
+\definecolor{pine}{HTML}{205854}
+\definecolor{paper}{HTML}{FBF4EB}
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.south west)},x=1bp,y=1bp,every node/.style={font=\sffamily}]
+\fill[paper] (0,0) rectangle (960,422);
+\draw[pine!60,line width=1bp] (480,378)--(480,361) (132,350)--(132,361)--(828,361)--(828,350) (364,361)--(364,350) (596,361)--(596,350);
+\node[fill=pine,text=white,rounded corners=13bp,inner xsep=20bp,inner ysep=6bp] at (480,391) {\bfseries\large Mara Bellwyn\quad /\quad Shared experience, projects and education};
+\foreach \x/\file/\label in {132/general/General,364/data/Data analysis,596/field/Fieldwork,828/research/Research}{
+\node[circle,fill=pine,inner sep=2.6bp] at (\x,350) {};
+\node[text=wine] at (\x,330) {\bfseries\fontsize{16bp}{19bp}\selectfont \label};
+\fill[wine!14,rounded corners=2bp] (\x-101,18) rectangle (\x+105,309);
+\node[fill=white,inner sep=0,anchor=north] at (\x,312) {\includegraphics[width=206bp]{build/\file.pdf}};
+}
+\end{scope}
+\end{tikzpicture}
+\end{document}

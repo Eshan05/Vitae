@@ -1,0 +1,66 @@
+Mira Calder
+Software Engineer | Portland, Oregon, USA
++1 (503) 555-0148 | mira@example.org | mira.example.org | code.example.org/mira
+Education
+Cascadia Polytechnic University 
+2023 – 2027
+B.S. in Computer Science, Minor in Mathematics | GPA 3.86/4.00 
+Portland, OR
+Experience
+Switchyard Transit 
+Jun 2026 – Sep 2026
+Software Engineering Intern 
+Seattle, WA
+• Developed a real-time arrival service in Go that combined GPS updates from 840 buses with scheduled stops to 
+predict transfers across 62 routes.
+• Cut median arrival error from 94 to 38 seconds by matching vehicles to road segments and accounting for time spent 
+boarding at busy stops.
+• Built a replay tool that let engineers reproduce a full rush hour of GPS traffic in under six minutes.
+Cascadia Systems Lab 
+Sep 2025 – May 2026
+Undergraduate Research Assistant 
+Portland, OR
+• Designed a trace-driven simulator to study how intermittent connectivity affects sensor networks, replaying 
+11 million readings from wildfire monitoring stations.
+• Reduced radio transmissions by 31% in field trials by batching redundant readings while preserving immediate alerts 
+for rapid temperature changes.
+• Released a reproducible benchmark suite with 16 failure scenarios for two partner research groups.
+Birchline Audio 
+May 2025 – Aug 2025
+Software Developer Intern 
+San Francisco, CA (Remote)
+• Implemented a browser-based waveform editor with Web Audio and Canvas, enabling producers to trim and 
+annotate two-hour recordings without downloading the original files.
+• Reduced time to first playback from 8.2 to 1.6 seconds by serving precomputed waveform peaks and fetching audio 
+ranges on demand.
+Open Shelf Cooperative 
+Oct 2024 – Apr 2025
+Web Developer, Part-time 
+Portland, OR
+• Launched a shared lending portal for 12 neighborhood libraries, replacing separate spreadsheets with a searchable 
+catalog and a single reservation system.
+• Wrote an import tool that matched 26,000 lending records to library cards and flagged ambiguous matches for 
+librarians to resolve before launch.
+• Added transactional holds in PostgreSQL to prevent two branches from reserving the same copy.
+Projects
+Driftwood | Source | Rust, SQLite, FUSE 
+Oct 2026
+• Created a versioned file system that lets developers mount any previous snapshot as a read-only directory and 
+recover individual files without restoring an entire backup.
+• Cut storage use by 68% across 90 daily snapshots of a source tree using content-defined chunking.
+Night Owl | Source | TypeScript, React Native, Python, PostGIS 
+Feb 2026
+• Built a campus walking map used by 1,200 students to find well-lit routes after dark, combining streetlight 
+inspections with pedestrian access data.
+• Adapted A* search to favor illuminated paths within a user-selected limit on extra walking time.
+Technical Skills
+ Languages: Go, Rust, Python, TypeScript, SQL, C++, Bash
+ Frontend & Mobile: React, React Native, Next.js, Canvas, Web Audio, Playwright
+ Databases & Messaging: PostgreSQL, PostGIS, SQLite, Redis, NATS
+ Cloud & Infrastructure: Linux, Docker, Kubernetes, AWS, Terraform, GitHub Actions, Grafana
+Achievements and Leadership
+• Received the College of Engineering’s undergraduate research fellowship, one of 12 awarded in 2025.
+• Placed second among 74 teams at the Pacific Northwest Collegiate Programming Invitational.
+• Led a team of 18 volunteers teaching introductory Python at four public libraries.
+• Maintained the university’s open transit data feed and mentored six first-time contributors.
+

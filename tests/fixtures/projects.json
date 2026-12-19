@@ -1,0 +1,47 @@
+{
+  "author": "Theo Fenwick",
+  "title": "Theo Fenwick — Computer Science Student",
+  "pages": 1,
+  "editorial_pages": 2,
+  "paper": "a4",
+  "headings": [
+    "Theo Fenwick",
+    "Education",
+    "Selected Projects",
+    "Open Source",
+    "Extracurricular Activities",
+    "Awards",
+    "Skills"
+  ],
+  "order": [
+    "Theo Fenwick",
+    "Education",
+    "Selected Projects",
+    "Open Source",
+    "Extracurricular Activities",
+    "Awards",
+    "Skills"
+  ],
+  "contact": [
+    "projects@example.org"
+  ],
+  "links": [
+    "mailto:projects@example.org",
+    "https://example.org/projects"
+  ],
+  "retain": [
+    "Lake Alder College",
+    "Python, Rust, TypeScript, SQL, Git, Linux, PostGIS and Web Audio",
+    "Volunteer Music Tutor"
+  ],
+  "groups": {
+    "Lake Alder College": [
+      "2024 – 2028",
+      "B.S. in Computer Science, Minor in Music"
+    ],
+    "Chamber Music Society": [
+      "2025 – Present",
+      "Rehearsal Coordinator"
+    ]
+  }
+}

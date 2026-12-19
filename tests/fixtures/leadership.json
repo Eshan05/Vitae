@@ -1,0 +1,51 @@
+{
+  "author": "Lena Ordel",
+  "title": "Lena Ordel — Principal Engineer, Energy Systems",
+  "pages": 1,
+  "paper": "a4",
+  "headings": [
+    "Lena Ordel",
+    "Professional Summary",
+    "Experience",
+    "Patents",
+    "Technical Leadership",
+    "Technical Skills",
+    "Education"
+  ],
+  "order": [
+    "Lena Ordel",
+    "Professional Summary",
+    "Experience",
+    "Patents",
+    "Technical Leadership",
+    "Technical Skills",
+    "Education"
+  ],
+  "contact": [
+    "leadership@example.org"
+  ],
+  "links": [
+    "mailto:leadership@example.org",
+    "https://example.org/leadership"
+  ],
+  "retain": [
+    "North Basin Grid",
+    "B.S. in Computer Engineering, East Bluff College",
+    "Granted Sep 2025",
+    "Granted Mar 2022",
+    "XX,XXX,101",
+    "XX,XXX,102",
+    "L. Ordel and J. Marr",
+    "11 years in grid automation"
+  ],
+  "groups": {
+    "North Basin Grid": [
+      "2021 – Present",
+      "Principal Engineer"
+    ],
+    "Grey Peak Instruments": [
+      "2015 – 2021",
+      "Senior Embedded Engineer"
+    ]
+  }
+}

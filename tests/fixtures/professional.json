@@ -1,0 +1,14 @@
+{
+  "transcript": "professional.txt",
+  "author": "Jonas Mereford",
+  "title": "Jonas Mereford — Staff Software Engineer · Logistics Systems",
+  "paper": "letter", "pages": 1,
+  "editorial_pages": 2,
+  "headings": ["Jonas Mereford", "Experience", "Open Source", "Education", "Technical Skills"],
+  "roles": ["H1", "H2", "L", "Link"],
+  "contact": ["jonas@example.com", "(612) 555-0181", "example.com/jonas"],
+  "links": ["mailto:jonas@example.com", "https://example.com/jonas", "https://example.com/cratepath"],
+  "order": ["Jonas Mereford", "Experience", "Red Spool", "Copper Finch", "Blue Quay", "Open Source", "Education", "Technical Skills"],
+  "groups": {"Red Spool Freight": ["Staff Software Engineer", "May 2022 – Present"], "Copper Finch Markets": ["Inventory", "January 2018 – April 2022"]},
+  "retain": ["offline delivery queue", "OpenTelemetry"]
+}

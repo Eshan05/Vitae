@@ -1,0 +1,13 @@
+{
+  "transcript": "undergraduate.txt",
+  "author": "Mira Calder",
+  "title": "Mira Calder — Software Engineer",
+  "paper": "a4", "pages": 1,
+  "headings": ["Mira Calder", "Education", "Experience", "Projects", "Technical Skills", "Achievements and Leadership"],
+  "roles": ["H1", "H2", "L", "Link"],
+  "contact": ["mira@example.org", "(503) 555-0148", "mira.example.org"],
+  "links": ["mailto:mira@example.org","https://example.org/mira","https://example.org/code","https://example.org/driftwood","https://example.org/night-owl"],
+  "order": ["Mira Calder","Education","Experience","Switchyard Transit","Cascadia Systems Lab","Birchline Audio","Open Shelf Cooperative","Projects","Driftwood","Night Owl","Technical Skills","Achievements and Leadership"],
+  "groups": {"Switchyard Transit":["Software Engineering Intern","Jun 2026 – Sep 2026"],"Driftwood":["Rust","Oct 2026"]},
+  "retain": ["840 buses","PostGIS","26,000 lending records"]
+}

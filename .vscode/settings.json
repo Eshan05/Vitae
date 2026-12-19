@@ -1,0 +1,12 @@
+{
+  "latex-workshop.latex.recipes": [
+    { "name": "Vitae (LuaLaTeX)", "tools": ["vitae-lua", "vitae-lua"] }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "vitae-lua",
+      "command": "lualatex",
+      "args": ["-no-shell-escape", "-interaction=nonstopmode", "-halt-on-error", "%DOC%"]
+    }
+  ]
+}

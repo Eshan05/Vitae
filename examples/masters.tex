@@ -1,0 +1,68 @@
+\DocumentMetadata{lang=en-US,tagging=on}
+\documentclass[style=classic,paper=a4,size=11]{vitae}
+% Optional entries are independent of the layout. Change true to false
+% or false to true below to choose how much sample content to include.
+\newif\ifextendedsample
+\extendedsampletrue
+\profile{Ravi Dalen}{Civil Engineering Graduate}{Portland, OR \sep \email{masters@example.org} \sep \href{https://example.org/masters}{example.org/masters}}
+\begin{document}
+\maketitle
+
+\cvsection{Education}
+\entry{Rivergate Institute of Technology}{2023 – 2026}{B.S. in Civil Engineering, Honors}{Portland, OR}
+\summary{GPA 3.86. Water resources concentration and applied mathematics minor.}
+\summary{Senior thesis, Estimating flood depth from street photographs. Advisor, Prof. Joan Elm.}
+\entry{Cedar Lock Community College}{2021 – 2023}{Associate of Science in Engineering}{Salem, OR}
+\ifextendedsample
+\summary{Completed the engineering transfer sequence while tutoring first-year calculus students.}
+\fi
+
+\cvsection{Selected Coursework}
+\skill{Water resources}{Open channel flow, drainage design, groundwater hydrology, watershed modeling}
+\skill{Applied mathematics}{Numerical methods, differential equations, probability, GIS}
+
+\cvsection{Thesis Research}
+\project{Flood depth from street photographs}{Python, QGIS}{2025 – 2026}
+\begin{highlights}
+  \item Matched 480 timestamped photographs with readings from municipal flood gauges at 12 intersections.
+  \item Used curb heights as reference points and measured how camera angle affected estimated water depth.
+  \item Held out three storms for validation and reported a median absolute error of nine centimeters.
+\end{highlights}
+
+% Keep the extended Editorial sample on two balanced pages. Revisit after editing.
+\ifextendedsample\ifx\vtStyle\vtClassicStyle\else\newpage\fi\fi
+\cvsection{Design Projects}
+\project{Rain gardens for Cedar Lock}{EPA SWMM}{2025}
+\begin{highlights}
+  \item Modeled runoff from 14 city blocks and compared three planting plans under a ten-year storm.
+  \item Presented a phased construction plan to the neighborhood council with maintenance costs for each site.
+\end{highlights}
+
+\ifextendedsample
+\project{Culvert inventory}{QGIS, GPS}{2024}
+\begin{highlights}
+  \item Surveyed 36 road crossings after winter storms and ranked them for inspection using debris depth, pipe diameter and the number of households served by each road.
+\end{highlights}
+
+\project{Stormwater retrofit}{AutoCAD, EPA SWMM}{2024}
+\summary{Designed a replacement inlet for a parking lot that flooded an accessible walkway. Compared construction costs and peak flows for three alternatives and presented the drawings to campus facilities staff.}
+\fi
+
+\cvsection{Teaching}
+\dated{\textbf{Calculus Tutor, Cedar Lock Learning Center}}{2022 – 2023}
+\summary{Led weekly calculus workshops for engineering transfer students.}
+
+\ifextendedsample
+\dated{\textbf{Peer mentor, Engineering Transfer Program}}{2024 – 2025}
+\summary{Helped 16 incoming students map community college credits to upper-level prerequisites and arrange laboratory placements.}
+\fi
+
+\cvsection{Licenses and Certifications}
+\dated{\textbf{Erosion Control Inspector License}, Cedar Lock County}{Expires Jun 2028}
+\dated{\textbf{Stormwater Site Inspector}, Rivergate Water Council}{Issued May 2026}
+
+\cvsection{Honors}
+\dated{\textbf{Rivergate Undergraduate Thesis Award}}{2026}
+\dated{\textbf{Watershed Scholars Transfer Fellowship}}{2023 – 2025}
+
+\end{document}

@@ -1,0 +1,53 @@
+{
+  "author": "Ravi Dalen",
+  "title": "Ravi Dalen — Civil Engineering Graduate",
+  "pages": 1,
+  "editorial_pages": 2,
+  "paper": "a4",
+  "headings": [
+    "Ravi Dalen",
+    "Education",
+    "Selected Coursework",
+    "Thesis Research",
+    "Design Projects",
+    "Teaching",
+    "Licenses and Certifications",
+    "Honors"
+  ],
+  "order": [
+    "Ravi Dalen",
+    "Education",
+    "Selected Coursework",
+    "Thesis Research",
+    "Design Projects",
+    "Teaching",
+    "Licenses and Certifications",
+    "Honors"
+  ],
+  "contact": [
+    "masters@example.org"
+  ],
+  "links": [
+    "mailto:masters@example.org",
+    "https://example.org/masters"
+  ],
+  "retain": [
+    "Rivergate Institute of Technology",
+    "Watershed Scholars Transfer Fellowship",
+    "Stormwater Site Inspector",
+    "Rivergate Water Council",
+    "Issued May 2026",
+    "Erosion Control Inspector License",
+    "Expires Jun 2028"
+  ],
+  "groups": {
+    "Rivergate Institute of Technology": [
+      "2023 – 2026",
+      "B.S. in Civil Engineering, Honors"
+    ],
+    "Cedar Lock Community College": [
+      "2021 – 2023",
+      "Associate of Science in Engineering"
+    ]
+  }
+}
