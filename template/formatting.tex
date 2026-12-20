@@ -1,0 +1,43 @@
+\input{template/styles/\vtStyle.tex}
+\def\vtAuto{auto}
+\ifx\vtFonts\vtAuto\let\vtFonts\vtDefaultFonts\fi
+\def\vtPagella{pagella}
+\ifx\vtFonts\vtPagella
+  \setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,
+    BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,
+    BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\fi
+\ifx\vtAccent\@empty\let\vtAccent\vtDefaultAccent\fi
+\definecolor{accent}{HTML}{\vtAccent}
+\definecolor{secondary}{HTML}{414B52}
+
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfdisplaydoctitle=true}
+\urlstyle{same}
+\def\vtClassicStyle{classic}
+\def\vtCompact{compact}\def\vtRelaxed{relaxed}
+\ifx\vtDensity\vtCompact
+  \ifx\vtStyle\vtClassicStyle\def\vtGap{5pt}\else
+    \geometry{left=13mm,right=13mm,top=11mm,bottom=10mm}
+    \linespread{0.94}\def\vtGap{3pt}\vtCompactEditorial
+  \fi
+\fi
+\ifx\vtDensity\vtRelaxed\linespread{1.10}\def\vtGap{10pt}\fi
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\raggedbottom
+\AtBeginDocument{\raggedright\hyphenpenalty=10000\clubpenalty=10000\widowpenalty=10000}
+
+\ifx\vtStyle\vtClassicStyle
+  \colorlet{secondary}{black}
+  \def\vtSeparator{\normalfont\textbar}
+  \def\vtTitleGap{1pt}
+  \def\vtSectionGap{3pt}
+\else
+  \def\vtSeparator{\textperiodcentered}
+  \def\vtTitleGap{4pt}
+  \def\vtSectionGap{5pt}
+\fi
+\setlength{\leftmargini}{0.325in}
+\renewcommand{\labelitemi}{\scriptsize\textbullet}

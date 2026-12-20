@@ -21,7 +21,7 @@ For a new private workspace, run this POSIX shell block from a fresh Vitae check
   set -eu
   mkdir -p local
   mkdir local/candidate
-  cp -R main.tex vitae.cls styles template content variants Makefile tools LICENSE local/candidate/
+  cp -R main.tex vitae.cls template content variants Makefile tools LICENSE local/candidate/
 )
 ```
 
@@ -39,7 +39,7 @@ Open `build/general.pdf` and the numbered PNGs. This first build verifies the to
 ## Import and tailor
 
 1. Prefer editable source. For a PDF, compare extracted text with the visible pages. Check columns, dates, accents, bullet boundaries and hyperlinks. Flag unreadable details privately. Never guess a metric or transfer achievements between employers.
-2. Choose one path. Use `main.tex` for a single document. For variants, replace the fictional header, education and relevant entries under `content/`. Keep an entry in one file and select it with literal root-relative `\input{...}` lines. Follow nested inputs too.
+2. Choose one path. Follow `main.tex` into `content/starter/` for the default résumé. For variants, replace the fictional header, education and relevant entries under `content/`. Keep an entry in one file and select it with literal root-relative `\input{...}` lines. Follow nested inputs too.
 3. Build a faithful general version before tailoring. For a backend version, copy `variants/general.tex` to an unused `variants/backend.tex`, change the headline and select relevant entries. Keep shared wording stable unless the change belongs in every version. For a distinct rewrite, create a separate entry and reference it only where requested.
 4. Check every selected source, rendered page, PDF title, author and link for leftover example details. Unused examples may still contain fictional data. Never send the whole workspace. Compare imported wording and dates with the original and list intentional omissions.
 5. Return paths to the PDFs, the changes and any uncertainty. Distinguish a successful compile from visual inspection and extraction tests. Never claim a proprietary ATS result from a local parser.
@@ -50,7 +50,7 @@ Use the actual document path in place of `DOC=variants/general.tex`. See [writin
 
 | Request | Edit boundary | Verification |
 | --- | --- | --- |
-| Critique or rewrite suggestions | Read the supplied material and the relevant [playbook](../skills/resume-editor/SKILL.md) | Cite the exact wording. Label untested fit estimates. |
+| Critique or rewrite suggestions | Read the supplied material and the relevant [playbook](../.agents/skills/resume-editor/SKILL.md) | Cite the exact wording. Label untested fit estimates. |
 | One role | Variant selection, headline or role-specific entry | Run `make check DOC=variants/general.tex` and `make preview DOC=variants/general.tex` for the target. Inspect page count, wrapping and links. |
 | Shared achievement | Trace the entry through all section files and variants | Rebuild each affected document. Confirm unaffected versions still match their approved copy where available. |
 | Styling experiment | Use a [scratch copy](layout.md#scratch-work). Keep the original intact. | `make compare DOC=variants/general.tex` renders Classic and Editorial. Inspect both in `build/compare/` and compare extracted words. |

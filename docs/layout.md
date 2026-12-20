@@ -8,7 +8,7 @@ Run this at the repository root for a fresh experiment directory.
 
 ```sh
 trial=$(make scratch)
-cp -R main.tex vitae.cls styles "$trial/"
+cp -R main.tex vitae.cls template content "$trial/"
 cd "$trial"
 lualatex main.tex
 lualatex main.tex
@@ -26,17 +26,18 @@ The map describes the project layout. A minimal download may contain only a stan
 
 | Path | Purpose |
 | --- | --- |
-| `main.tex` | Starting document and editable example |
-| `vitae.cls` | Shared LaTeX commands and document settings |
-| `styles/` | Classic and Editorial presentation |
-| `template/setup.tex` | Modular preamble with shared class options and header import |
+| `main.tex` | Orders sections from `content/starter/` |
+| `vitae.cls` | Class options and module imports |
+| `template/{packages,formatting,commands}.tex` | Package imports, formatting defaults and résumé commands |
+| `template/styles/` | Classic and Editorial presentation |
+| `template/setup.tex` | Shared preamble and header for the four variants |
 | `content/` | Header, education, skills, methods, achievements and reusable section selections |
 | `content/{experience,projects,publications,certifications}/` | Entries shared by multiple applications |
 | `variants/` | Selections and ordering of shared entries |
 | `examples/` | Undergraduate, professional and academic starting points |
 | `tools/`, `Makefile` | Optional validation, packaging and local workflows |
 | `tests/fixtures/`, `tests/visual/` | Synthetic inputs and published visual references |
-| `skills/`, `AGENTS.md` | Optional reviewer guidance and repository navigation |
+| `.agents/skills/`, `AGENTS.md` | Optional reviewer guidance and repository navigation |
 | `docs/`, `README.md`, `LICENSE` | Guides, quick start and reuse terms |
 | `.github/`, `.vscode/` | Automation and portable editor settings |
 | `.gitignore`, `.gitattributes` | Ignore rules and consistent line endings for public source hashes |
@@ -68,12 +69,12 @@ Use `git check-ignore -v -- .scratch/font-test/main.pdf` to see the matching rul
 
 ## Finding individual files
 
-- `examples/{undergraduate,professional,academic}.tex` are the public package inputs. The root starter begins as a copy of the undergraduate example so you can edit it independently.
-- `styles/{classic,editorial}.tex` hold the layout choices. The [four variants](writing.md#variants) select entries independently of the single-file starter.
+- The nine files in `examples/` supply the public exports. [Undergraduate](../examples/undergraduate.tex) keeps the starter content in one file. Run `make standalone` for self-contained versions with the class and styles embedded.
+- `template/styles/{classic,editorial}.tex` hold the layout choices. The [four variants](writing.md#variants) select entries independently of the modular starter.
 - [Agent guide](agents.md) covers imports and task verification. `docs/writing.md` describes composition. `docs/workflows.md` covers checks, snapshots and exports.
 - `tools/vitae.py` handles example builds, distribution and links. `tools/checks.py` reads PDFs. `tools/applications.py` manages private drafts. `tools/requirements.txt` pins the optional PDF tools.
 - `tests/test_vitae.py` runs isolated tests. `tests/clean.py` rehearses the local release in a temporary copy. `tests/fixtures/` contains the public file hashes, per-example checks, reviewed transcripts and the long-entry input. `tests/visual/` holds a PNG per page and style, including the README previews.
-- [Résumé editor](../skills/resume-editor/SKILL.md) routes tasks to eight workflows in `playbooks/`, five guides in `references/` and seven reviewer prompts in `agents/`. The YAML files are portable prompts. The host controls delegation. `.github/workflows/check.yml` contains CI. `.vscode/settings.json` provides a LaTeX Workshop recipe for the root starter.
+- [Résumé editor](../.agents/skills/resume-editor/SKILL.md) routes tasks to eight workflows in `playbooks/`, five guides in `references/` and seven reviewer prompts in `agents/`. The YAML files are portable prompts. The host controls delegation. `.github/workflows/check.yml` contains CI. `.vscode/settings.json` provides a LaTeX Workshop recipe for the root starter.
 - Ignored `build/compare/` and `build/evaluation/` contain style pairs and validation outputs. Logs and extracted text can contain personal information. `dist/` contains versioned example ZIPs and single-file sources.
 - Ignored `applications/tracker.csv` indexes `applications/<id>/draft/` and `applications/<id>/submission/`. Each submission contains `submitted.pdf`, `source/` and `sha256.json`. Back these up together.
 

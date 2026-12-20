@@ -1,8 +1,8 @@
 {
   "LICENSE": "b787ec63538ae48f2169397d5d11d16d0b875af51bebbd0054379f97af9e2d51",
-  "vitae.cls": "a02ef8cbc4e13f73c704b416965abb5b61e71f282482029ed60e2310b45ca85c",
-  "styles/classic.tex": "568e70d5f44f802cb510370541dde717b28d67c1a830545c89d192d62d5f4971",
-  "styles/editorial.tex": "61373413d45c6f8d00c0f0b08eddd311d1ed041cb0810ad1dd33a8ecf9fd5093",
+  "vitae.cls": "9810439adc919f90192ce58567e642ca853bd5b32e048ee5d625acebe8190580",
+  "template/styles/classic.tex": "568e70d5f44f802cb510370541dde717b28d67c1a830545c89d192d62d5f4971",
+  "template/styles/editorial.tex": "61373413d45c6f8d00c0f0b08eddd311d1ed041cb0810ad1dd33a8ecf9fd5093",
   "examples/undergraduate.tex": "ecaaa02f3f35771f0eeb2926d064d740e18cbecd798c18c270012ba492bd7628",
   "examples/professional.tex": "3a5be09b9e64e42a8a6a91a2a268ccb2d1e725619860fe759220c00458c25b19",
   "examples/academic.tex": "dba10dbe611db3595a8f6767ab5861e0f7f9b9746a521b56933a31597aeefd01",
@@ -11,5 +11,8 @@
   "examples/progression.tex": "fa2dfc49289111ab915dcaf684ac4bb18942d399740e23cb90b0cfbf4519beb5",
   "examples/leadership.tex": "a24cd1af88133ecd9c8dc4c7d7abbe27c0bccf4f37e7096778f57271474646ac",
   "examples/masters.tex": "8defa39ca9c7b010cd86b52346022da41a07bd16ce82a12780d3aaa721e3c6cc",
-  "examples/early-career.tex": "3f573c7f08a44da629e1477da4710e792d1dc98bb38116316d61257ebbc386e5"
+  "examples/early-career.tex": "3f573c7f08a44da629e1477da4710e792d1dc98bb38116316d61257ebbc386e5",
+  "template/packages.tex": "655e325a379634c248d627f56c76275dab9235f47c61a28be3a166b21ef334ef",
+  "template/formatting.tex": "3f73273ce3096af0882fbc64d014e72cf31997c22e88eb65b0e671db208cf9c7",
+  "template/commands.tex": "3f4fa8897e5a5ad32e56e3c9c3fd7470f7354f8baa60039edb8cb67f7e1ca47b"
 }

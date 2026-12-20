@@ -50,11 +50,11 @@ Keep the arguments in author, title, venue order for both styles. Editorial lead
 
 ## Variants
 
-Keep [main.tex](../main.tex) for a single file. For repeated applications, copy the following into a private workspace. Run from the repository root with a fresh destination.
+Use [the inline example](../examples/undergraduate.tex) for single-file editing or [main.tex](../main.tex) for separate sections. For repeated applications, copy the following into a private workspace. Run from the repository root with a fresh destination.
 
 ```sh
 mkdir -p local/mara
-cp -R vitae.cls styles template content variants local/mara/
+cp -R vitae.cls template content variants local/mara/
 cd local/mara
 lualatex variants/general.tex
 lualatex variants/general.tex

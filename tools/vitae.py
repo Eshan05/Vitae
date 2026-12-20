@@ -15,7 +15,8 @@ import zipfile
 EXAMPLES = ("undergraduate", "projects", "research-intern", "professional", "progression",
             "leadership", "masters", "early-career", "academic")
 STYLES = ("classic", "editorial")
-SHARED = ("LICENSE", "vitae.cls", "styles/classic.tex", "styles/editorial.tex")
+MODULES = ('template/packages.tex', 'template/formatting.tex', 'template/commands.tex')
+SHARED = ("LICENSE", "vitae.cls", *MODULES, "template/styles/classic.tex", "template/styles/editorial.tex")
 PUBLIC = (*SHARED, *(f"examples/{name}.tex" for name in EXAMPLES))
 MANIFEST = Path("tests/fixtures/public.json")
 DIST = Path("dist")
@@ -66,10 +67,12 @@ def standalone(files):
     cls = cls.replace(r"\ProcessKeyOptions[ vitae ]",
                       r"\exp_args:NnV \keys_set:nn {vitae} \VitaeOptions")
     cls = cls.replace(r"\LoadClass", r"\documentclass")
-    classic, editorial = (files[f"styles/{s}.tex"].decode() for s in STYLES)
+    for module in MODULES:
+        cls = cls.replace(r"\input{" + module + "}", files[module].decode())
+    classic, editorial = (files[f"template/styles/{s}.tex"].decode() for s in STYLES)
     styles = "\\def\\vtClassic{classic}\n\\ifx\\vtStyle\\vtClassic\n" + classic
     styles += "\\else\n" + editorial + "\\fi"
-    cls = cls.replace(r"\input{styles/\vtStyle.tex}", styles)
+    cls = cls.replace(r"\input{template/styles/\vtStyle.tex}", styles)
     preamble = (r"\def\VitaeOptions{" + options + "}\n"
                 "% Layout definitions. Scroll to EDIT CONTENT for the document.\n"
                 "\\makeatletter\n\\ExplSyntaxOn" + cls +
@@ -163,21 +166,22 @@ def render(doc, style, dest, files=None):
         root = Path(temp)
         if files:
             for name in SHARED:
-                (root / name).parent.mkdir(exist_ok=True)
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
                 (root / name).write_bytes(files[name])
             text = files[str(doc)].decode()
         else:
             text = doc.read_text()
+        if not files:
+            shutil.copytree("template", root / "template")
         setup = Path("template/setup.tex")
         if not files and r"\input{template/setup}" in text:
-            (root / setup).parent.mkdir()
             (root / setup).write_text(styled(setup.read_text(), style))
             (root / "main.tex").write_text(text)
         else:
             (root / "main.tex").write_text(styled(text, style))
         if not files:
             # Compare local documents with the same root-relative inputs as make build.
-            for name in ("vitae.cls", "styles", "content", "variants", "local"):
+            for name in ("vitae.cls", "content", "variants", "local"):
                 if Path(name).exists():
                     (root / name).symlink_to(Path(name).resolve())
         pdf = compile_tex(root)

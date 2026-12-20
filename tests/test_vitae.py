@@ -88,7 +88,7 @@ class VitaeTest(unittest.TestCase):
 
     def test_distribution_boundary(self):
         with workspace():
-            for name in ("local/draft.tex", "applications/test.csv", "main.tex", "styles/extra.tex"):
+            for name in ("local/draft.tex", "applications/test.csv", "main.tex", "template/styles/extra.tex"):
                 Path(name).parent.mkdir(exist_ok=True)
                 Path(name).write_text("PRIVATE-CANARY")
             package("bundle", "v1.0.0")

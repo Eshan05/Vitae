@@ -80,7 +80,7 @@ The dates and outcomes above are fictional. Updating the tracker leaves the froz
 | --- | --- |
 | `make test` | Isolated fixtures, variants, edited standalone, application integrity, package privacy and link generation |
 | `make evaluate` | Eighteen example and style combinations, extraction checks and visual comparisons |
-| `make bundle` | Nine Overleaf ZIPs with `main.tex`, the class, both styles and LICENSE |
+| `make bundle` | Nine Overleaf ZIPs with `main.tex`, the class, template modules, both styles and LICENSE |
 | `make standalone` | Nine editable, self-contained TeX files with the MIT notice |
 | `make release` | Tests, both exports, evaluation and isolated double compilation of each export with pixel comparison |
 

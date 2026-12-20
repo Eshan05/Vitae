@@ -16,7 +16,7 @@
 
 Writing your résumé with an AI agent is fast. Explaining your preferences all over again, constantly checking what else it changed visually and fixing the same thing in four different files? That’s where the time goes, and that's the gap Vitae fills! No more time spent with CAPS on with your agent when verification loops are solved.
 
-That long prompt you keep pasting into every new chat? Save it in [your agent’s instructions](AGENTS.md) and personalise the [editing and review playbooks](skills/resume-editor/playbooks) around how you write. Your résumé is **modular** too. [Create variants for different roles](#one-candidate-four-resumes), pick which projects lead each one and update a shared internship once for all four.
+That long prompt you keep pasting into every new chat? Save it in [your agent’s instructions](AGENTS.md) and personalise the [editing and review playbooks](.agents/skills/resume-editor/playbooks) around how you write. Your résumé is **modular** too. [Create variants for different roles](#one-candidate-four-resumes), pick which projects lead each one and update a shared internship once for all four.
 
 Vitae handles the repetitive checks. [Turn your checklist into tests](docs/workflows.md#decide-what-a-document-must-preserve) for page count, section order and links, and see how three independent PDF readers extract your text. One command [shows your draft alongside the last version you approved](docs/workflows.md#personal-review-and-export). Once you approve the changes, Vitae checks every page pixel by pixel and verifies link destinations before exporting your PDF.
 
@@ -36,9 +36,9 @@ Vitae handles the repetitive checks. [Turn your checklist into tests](docs/workf
 
 ### Work with your favourite AI agent
 
-- 🤖 **Give your agent a head start** with [workspace instructions](AGENTS.md) and an [editing skill](skills/resume-editor/SKILL.md) it can read right in the repo. Add your preferences once instead of pasting them into every chat.
-- ✍️ **Customise [eight playbooks](skills/resume-editor/playbooks)** for everything from uncovering details worth including to trying alternative layouts and reviewing the finished PDF.
-- 👥 **Get a second opinion or a full review panel** with [seven reviewer profiles](skills/resume-editor/agents). See what a recruiter notices first and which claims a skeptical interviewer would question.
+- 🤖 **Give your agent a head start** with [workspace instructions](AGENTS.md) and an [editing skill](.agents/skills/resume-editor/SKILL.md) it can read right in the repo. Add your preferences once instead of pasting them into every chat.
+- ✍️ **Customise [eight playbooks](.agents/skills/resume-editor/playbooks)** for everything from uncovering details worth including to trying alternative layouts and reviewing the finished PDF.
+- 👥 **Get a second opinion or a full review panel** with [seven reviewer profiles](.agents/skills/resume-editor/agents). See what a recruiter notices first and which claims a skeptical interviewer would question.
 
 ### Catch mistakes before you send
 
@@ -57,7 +57,7 @@ Vitae handles the repetitive checks. [Turn your checklist into tests](docs/workf
 <a id="quick-start"></a>
 ## ⚡ Quick start
 
-In a **private copy**, edit the name, headline, contact details and sections in `main.tex`. To use a different example, copy its contents into `main.tex` first. From the project root, run twice and open `main.pdf`.
+In a **private copy**, edit [your header](content/starter/header.tex) and [sections](content/starter/) and reorder them in [main.tex](main.tex). Prefer all your text in one file? Copy [the same résumé](examples/undergraduate.tex) or another gallery example over `main.tex`. From the project root, run twice and open `main.pdf`.
 
 ```sh
 lualatex main.tex
@@ -150,7 +150,7 @@ Run `make bundle`, upload a ZIP from `dist/` to Overleaf and select **LuaLaTeX**
 <details>
 <summary>Examples and other ways to import</summary>
 
-**Without Make** upload a ZIP with your example renamed to `main.tex`, `vitae.cls`, `LICENSE` and `styles/` at the root.
+**Without Make** upload a ZIP with your example renamed to `main.tex`, `vitae.cls`, `LICENSE` and the entire `template/` folder at the root.
 
 **Prefer a single file?** Run `make standalone` and search for `EDIT CONTENT`.
 

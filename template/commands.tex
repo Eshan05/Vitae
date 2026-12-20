@@ -1,0 +1,35 @@
+\newcommand{\headline}[1]{\ifx\vtStyle\vtClassicStyle\textls[83]{#1}\else#1\fi}
+% Keep text in source order. A long label can wrap before the date.
+\newcommand{\vtRow}[2]{#1\unskip\nobreak\hspace{.7em}\hfill
+  \penalty50\hspace*{0pt}\hfill\mbox{\vtDate{#2}}\par}
+\newcommand{\profile}[3]{%
+  \def\vtAuthor{#1}%
+  \hypersetup{pdfauthor={#1},pdftitle={#1 — #2}}%
+  \renewcommand{\maketitle}{\vtHeader{#1}{#2}{#3}}}
+\newcommand{\email}[1]{\href{mailto:#1}{\nolinkurl{#1}}}
+\newcommand{\sep}{\unskip\enspace{\color{accent}\vtSeparator}\enspace\ignorespaces}
+\newcommand{\vtName}[1]{%
+  \@startsection{section}{1}{0pt}{1sp}{\vtTitleGap}{\vtNameFont}*{#1}}
+\newcommand{\cvsection}[1]{%
+  \@startsection{subsection}{2}{0pt}{\dimexpr\vtGap+\vtSectionGap\relax}{4pt}{\vtHeading}*{#1}%
+  \vtAfterHeading}
+\newcommand{\entry}[4]{%
+  \par\addvspace{\vtGap}\vtRow{\textbf{#1}}{#2}\nobreak
+  {\color{secondary}\ifx\vtStyle\vtClassicStyle\small\itshape\def\vtDate##1{##1}\fi\vtRow{\textit{#3}}{#4}}\nobreak}
+\newcommand{\dated}[2]{\par\addvspace{\vtGap}\vtRow{#1}{#2}}
+\newcommand{\project}[3]{\dated{\textbf{#1}\sep{\small\emph{#2}}}{#3}\nobreak}
+\newcommand{\credential}[3]{\dated{\textbf{#1}, #2}{#3}}
+\newcommand{\skill}[2]{\par{\small\hspace*{10pt}\textbf{#1:} #2\par}}
+\newcommand{\summary}[1]{\par\addvspace{3pt}#1\par}
+\newcommand{\publication}[3]{\par\addvspace{\vtGap}%
+  \ifx\vtStyle\vtClassicStyle
+    \begingroup\hangindent=1.3em #1. #2. \emph{#3}\par\endgroup
+  \else
+    {\small\textbf{#2}\par\nobreak #1. \emph{#3}\par}%
+  \fi}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{doi\,\detokenize{#1}}}}
+\newenvironment{highlights}{%
+  \small\setlength{\topsep}{2pt}\setlength{\partopsep}{0pt}\begin{itemize}
+    \setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
+    \setlength{\parsep}{0pt}\setlength{\topsep}{2pt}%
+}{\end{itemize}}

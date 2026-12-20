@@ -13,9 +13,9 @@ Answer questions without editing. Keep experiments separate from approved files.
 
 ## Choose the source
 
-- For a single résumé, edit the user's chosen document. The root starter is `main.tex`. The nine files in `examples/` are independent examples.
-- For repeated applications, read [Variants](docs/writing.md#variants). Start at `variants/<role>.tex`, follow its inputs into `content/`, and check which other variants include an entry before editing it. The modular preamble is `template/setup.tex`. Changes to `vitae.cls` or `styles/` affect both workflows.
-- For writing, tailoring, critique or preview work, open the optional [résumé editor](skills/resume-editor/SKILL.md) and follow only the relevant playbook. For an individual reviewer, read its YAML as instructions. No particular agent runtime is required.
+- For a single résumé, edit the user's chosen document. The root `main.tex` assembles `content/starter/` sections. The nine files in `examples/` are independent examples.
+- For repeated applications, read [Variants](docs/writing.md#variants). Start at `variants/<role>.tex`, follow its inputs into `content/`, and check which other variants include an entry before editing it. The modular preamble is `template/setup.tex`. Changes to `vitae.cls` or `template/styles/` affect both workflows.
+- For writing, tailoring, critique or preview work, open the optional [résumé editor](.agents/skills/resume-editor/SKILL.md) and follow only the relevant playbook. For an individual reviewer, read its YAML as instructions. No particular agent runtime is required.
 
 ## Verify the target
 
